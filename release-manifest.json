@@ -1,14 +1,211 @@
 {
-  "status": "NOT APPROVED FOR PUBLICATION",
-  "live_site_changed": false,
-  "website_directory": "website-ready",
-  "private_directory": "private",
-  "record_downloads_in_website": false,
-  "excluded_context_screenshots": true,
-  "requirements": [
-    "Explicit approval for exact content and target website",
-    "Completed redaction review for any future record downloads",
-    "Verified receipt wording retained",
-    "Third-party attribution retained"
+  "page_url": "https://arkansasaccountabilityproject.org/jurisdictions/sherwood/email-retention/",
+  "local_build_only": true,
+  "baseline_hashes": {
+    "jurisdictions/sherwood/index.html": "b8529ce0564dfc81385587f5ff715178ae4af3267f5c96cfe19bb99364cc552e",
+    "evidence-repository/index.html": "6818eee0a4095f4bb73a0ac9cc4ba5acfa0f035249f42ea273a1d7288c183164",
+    "sitemap.xml": "015361c0a4b0f9bda3a92b64570fac032e8139d2a047e69da7b1dc0728744be4"
+  },
+  "files": [
+    {
+      "path": "assets/sherwood-email-retention/Appendix-I-preview.jpg",
+      "bytes": 62313,
+      "sha256": "640fe7ebaf6282af20eb7997cac5d7623c5015bd64310b9be3740ee5b861eaa6"
+    },
+    {
+      "path": "assets/sherwood-email-retention/Appendix-J-preview.jpg",
+      "bytes": 46244,
+      "sha256": "6fcc439ab8a751549d94d54c1cdc1292e8b97063aafaa7567118c82a2ee60c2f"
+    },
+    {
+      "path": "assets/sherwood-email-retention/council-video-poster.jpg",
+      "bytes": 97790,
+      "sha256": "eded473c55eb839d02c1e25542f608b3693a1bbccf22e0f54ad88d7fa89b52ca"
+    },
+    {
+      "path": "assets/sherwood-email-retention/Exhibit-B-preview.jpg",
+      "bytes": 42634,
+      "sha256": "20621d78ccebb4219022bac4548495c5a37ea735f3904bc859deae3e293e7f8c"
+    },
+    {
+      "path": "assets/sherwood-email-retention/Exhibit-C-preview.jpg",
+      "bytes": 84781,
+      "sha256": "1b3b464105ec7d7fda1da0912268d3b2d42faf0faddc875c986cea0cc65b88fe"
+    },
+    {
+      "path": "assets/sherwood-email-retention/Exhibit-D-preview.jpg",
+      "bytes": 102149,
+      "sha256": "2649c2fb0d11518307dad272d6728fda11c86dd7731d450b11d6c7d23b5c5a38"
+    },
+    {
+      "path": "assets/sherwood-email-retention/Exhibit-E-preview.jpg",
+      "bytes": 82540,
+      "sha256": "a8f2b6e26bfa783cede54866a4e56311da2225214a014b0c47196e9a75228652"
+    },
+    {
+      "path": "assets/sherwood-email-retention/Exhibit-F1-preview.jpg",
+      "bytes": 58806,
+      "sha256": "40ee6dd024df8ccb2b73d3f1bdf38ce4f59b311607f057c8aa03beb346e160bf"
+    },
+    {
+      "path": "assets/sherwood-email-retention/Exhibit-F2-preview.jpg",
+      "bytes": 71700,
+      "sha256": "3c8dd9172b660ca8c093c7a07031d83749b7efa5f08416cf4573a89c8a3dd91e"
+    },
+    {
+      "path": "assets/sherwood-email-retention/Exhibit-G1-preview.jpg",
+      "bytes": 97465,
+      "sha256": "2ec381d9438c2ffa5aefc7ce92fc6bf7acc47b18ebe7959dd8308d14fb5ef635"
+    },
+    {
+      "path": "assets/sherwood-email-retention/Exhibit-G2-preview.jpg",
+      "bytes": 42173,
+      "sha256": "3ff1598398efbee8e7d5b44941989ab7aa9fc2be6be39083ae083797bc1b93bc"
+    },
+    {
+      "path": "assets/sherwood-email-retention/Exhibit-H1-preview.jpg",
+      "bytes": 19657,
+      "sha256": "d42542d33b0d001146fcc2a0496c05a2fd5fdfb2715ea922cf58e5679d1b9648"
+    },
+    {
+      "path": "assets/sherwood-email-retention/Exhibit-H2-preview.jpg",
+      "bytes": 80174,
+      "sha256": "e8d6465e96f8d151f1fa26d907fb7c8127fc108eef6090952db931ab5d49eef9"
+    },
+    {
+      "path": "assets/sherwood-email-retention/review.css",
+      "bytes": 2241,
+      "sha256": "4a3c7f7c75b9d00e27939c2416ff4c65cf98da577d19871baef15f88ce721705"
+    },
+    {
+      "path": "assets/sherwood-email-retention/review.js",
+      "bytes": 546,
+      "sha256": "c3343b56be2e3aa818214cb6f5ea586ecd1d82824188ae3ae08e71ad426f9c4b"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Appendix-I.png",
+      "bytes": 427838,
+      "sha256": "633161c968b6ac72b4c53d2fd7765288f8702310f39f741db0d573e5c4f74d85"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Appendix-J.png",
+      "bytes": 310207,
+      "sha256": "7c1b53414891419a755d30a4c8e1b60cd480b47848dda7aacb85fdce1d6c1b45"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/ARAP-Sherwood-Evaluation-and-Evidence-v2.pdf",
+      "bytes": 5009614,
+      "sha256": "f4f1741d8c48491a33fa54099ead020f4110b03ef0b6a9399807376716220a19"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/ARAP-Sherwood-Evaluation-v2.pdf",
+      "bytes": 17295,
+      "sha256": "23b0048a98c2880d82eb0dc0f52404c54002e1146dcbe16fd59a6a32533ce6be"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/council-captions-auto.srt",
+      "bytes": 4708,
+      "sha256": "998d180adcea640fdcb2ae594b5f55483bd93218c84d9238273f5d20807604b0"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/council-captions-auto.vtt",
+      "bytes": 4803,
+      "sha256": "04da1b115779e235348af4568e4fc5e803e78e9b8202caa046b38cfe75ecb2e0"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/council-email-retention-web.mp4",
+      "bytes": 14048488,
+      "sha256": "000f8648715299db1b247210719af463576e8a8905c01151d8447003c9f861c5"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/document-evidence-bundle.zip",
+      "bytes": 8181437,
+      "sha256": "6027278594d186ce49105407d62e63a1c19622b3765ab8ede148794689434da2"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Exhibit-A-Machine-Transcript.txt",
+      "bytes": 3669,
+      "sha256": "3aec0a2319facf2480bbb4e7f4a455953da69e72c49ff3e4cdf465849dcffeb6"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Exhibit-B.png",
+      "bytes": 382836,
+      "sha256": "3666f77ff5931d022cc0f94d8ad8ff09001a6eafb4cac92d74401a5cf966cc8e"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Exhibit-C.png",
+      "bytes": 432351,
+      "sha256": "9cc0d38ad8f6547407c51b19bbebeaa89f6ce564f4522df70a396fb53293f718"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Exhibit-D.png",
+      "bytes": 515067,
+      "sha256": "60d2b3b5571c30f54a55444f0aa121d4d18a701ae8bcc9ad90e550179a7ff397"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Exhibit-E.png",
+      "bytes": 418031,
+      "sha256": "282435ed358b9483d5ea75019d53c3cce033e630a7f73b3508574262f86dd401"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Exhibit-F1.png",
+      "bytes": 370513,
+      "sha256": "9d6f9bbd9decf6f1a7730f26f0691fa18fb96396ce4a816de40f4a98d7031f16"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Exhibit-F2.png",
+      "bytes": 378276,
+      "sha256": "ddc4adfb3a9642f55aaaefba3d341f55e9dfda009b584867717d23774e18a554"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Exhibit-G1.png",
+      "bytes": 497411,
+      "sha256": "732279c7c314b0ff5956e0a37e2d9419471cdf1cfbbfbc30a5605a8450eb882a"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Exhibit-G2.png",
+      "bytes": 262023,
+      "sha256": "c8c2c5d55566f33fdd092e1c4d2ed0d1d9675dc77326c77b2f3c9cc9c8572529"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Exhibit-H1.png",
+      "bytes": 115782,
+      "sha256": "432d51d0f534f6759f217c7c5adea035c9f4667aabc43c7e3a14654036abd6be"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/Exhibit-H2.png",
+      "bytes": 587069,
+      "sha256": "f1218834d3da57ce0fa289851daec2ef1678f8050878e644f74b99c4b47fb655"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/SHA256SUMS.txt",
+      "bytes": 1664,
+      "sha256": "25f0f52fffd87dd57b91c990666ab4f8384e34f8c48f2c1004d41db7c7be456c"
+    },
+    {
+      "path": "downloads/sherwood/email-retention/source-manifest.json",
+      "bytes": 7091,
+      "sha256": "016e33e4bb74972c0e3f05e8a21682f1fd047bae2bd24412bd6f7da5dce428de"
+    },
+    {
+      "path": "evidence-repository/index.html",
+      "bytes": 12240,
+      "sha256": "4face4a39f15bc3171fb0e8e9e737cabc137bfc04f2c7d64223e9d48aad75bfe"
+    },
+    {
+      "path": "jurisdictions/sherwood/email-retention/index.html",
+      "bytes": 31750,
+      "sha256": "9b6b6c967675217251e1acaed8185a22be0c5e7880978b44a74a32353536cae4"
+    },
+    {
+      "path": "jurisdictions/sherwood/index.html",
+      "bytes": 32615,
+      "sha256": "6ba2b3550822f776c383f23581972cfebcf56df22c8fa66650818137f435b2ed"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 8880,
+      "sha256": "dbc95949bc0ac2e224c168be5a4dfefa5f5dd290deb29e3eb7a9b778c52ca04c"
+    }
   ]
 }

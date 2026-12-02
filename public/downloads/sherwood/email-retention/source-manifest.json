@@ -1,0 +1,173 @@
+{
+  "review_date": "2026-12-02",
+  "exhibits": [
+    {
+      "exhibit": "B",
+      "title": "Policy cover and stated effective date",
+      "foia": "CITY-2026-167",
+      "pdf_page": 1,
+      "source_sha256": "e292a33125f83baa68aa58a5504436fc85de6d86f291e9c7e9411ff461f2323d",
+      "png": "Exhibit-B.png",
+      "source_filename": "ITCSD Policy - Working - 2-3-2025.pdf",
+      "public_image_sha256": "3666f77ff5931d022cc0f94d8ad8ff09001a6eafb4cac92d74401a5cf966cc8e",
+      "redactions": [],
+      "excerpt": false
+    },
+    {
+      "exhibit": "C",
+      "title": "Applicability to elected officials",
+      "foia": "CITY-2026-167",
+      "pdf_page": 3,
+      "source_sha256": "e292a33125f83baa68aa58a5504436fc85de6d86f291e9c7e9411ff461f2323d",
+      "png": "Exhibit-C.png",
+      "source_filename": "ITCSD Policy - Working - 2-3-2025.pdf",
+      "public_image_sha256": "9cc0d38ad8f6547407c51b19bbebeaa89f6ce564f4522df70a396fb53293f718",
+      "redactions": [],
+      "excerpt": false
+    },
+    {
+      "exhibit": "D",
+      "title": "Permitted email deletion",
+      "foia": "CITY-2026-167",
+      "pdf_page": 4,
+      "source_sha256": "e292a33125f83baa68aa58a5504436fc85de6d86f291e9c7e9411ff461f2323d",
+      "png": "Exhibit-D.png",
+      "source_filename": "ITCSD Policy - Working - 2-3-2025.pdf",
+      "public_image_sha256": "60d2b3b5571c30f54a55444f0aa121d4d18a701ae8bcc9ad90e550179a7ff397",
+      "redactions": [],
+      "excerpt": false
+    },
+    {
+      "exhibit": "E",
+      "title": "Indefinite retention and Deleted Items purge",
+      "foia": "CITY-2026-167",
+      "pdf_page": 5,
+      "source_sha256": "e292a33125f83baa68aa58a5504436fc85de6d86f291e9c7e9411ff461f2323d",
+      "png": "Exhibit-E.png",
+      "source_filename": "ITCSD Policy - Working - 2-3-2025.pdf",
+      "public_image_sha256": "282435ed358b9483d5ea75019d53c3cce033e630a7f73b3508574262f86dd401",
+      "redactions": [],
+      "excerpt": false
+    },
+    {
+      "exhibit": "F1",
+      "title": "IT Director response - November 30, 2026",
+      "foia": "CITY-2026-224",
+      "pdf_page": 1,
+      "source_sha256": "c974995d2197ab66f0a7b58ae92e8fddec8508233c07dd0ab02a698694f127b0",
+      "png": "Exhibit-F1.png",
+      "source_filename": "Cameron Email.pdf",
+      "public_image_sha256": "9d6f9bbd9decf6f1a7730f26f0691fa18fb96396ce4a816de40f4a98d7031f16",
+      "redactions": [],
+      "excerpt": false
+    },
+    {
+      "exhibit": "F2",
+      "title": "Request categories accompanying the IT reply",
+      "foia": "CITY-2026-224",
+      "pdf_page": 2,
+      "source_sha256": "c974995d2197ab66f0a7b58ae92e8fddec8508233c07dd0ab02a698694f127b0",
+      "png": "Exhibit-F2.png",
+      "source_filename": "Cameron Email.pdf",
+      "public_image_sha256": "ddc4adfb3a9642f55aaaefba3d341f55e9dfda009b584867717d23774e18a554",
+      "redactions": [],
+      "excerpt": false
+    },
+    {
+      "exhibit": "G1",
+      "title": "IT monitoring for public records requests",
+      "foia": "CITY-2026-167",
+      "pdf_page": 11,
+      "source_sha256": "e292a33125f83baa68aa58a5504436fc85de6d86f291e9c7e9411ff461f2323d",
+      "png": "Exhibit-G1.png",
+      "source_filename": "ITCSD Policy - Working - 2-3-2025.pdf",
+      "public_image_sha256": "732279c7c314b0ff5956e0a37e2d9419471cdf1cfbbfbc30a5605a8450eb882a",
+      "redactions": [],
+      "excerpt": false
+    },
+    {
+      "exhibit": "G2",
+      "title": "Monitoring authorization - continued",
+      "foia": "CITY-2026-167",
+      "pdf_page": 12,
+      "source_sha256": "e292a33125f83baa68aa58a5504436fc85de6d86f291e9c7e9411ff461f2323d",
+      "png": "Exhibit-G2.png",
+      "source_filename": "ITCSD Policy - Working - 2-3-2025.pdf",
+      "public_image_sha256": "c8c2c5d55566f33fdd092e1c4d2ed0d1d9675dc77326c77b2f3c9cc9c8572529",
+      "redactions": [],
+      "excerpt": false
+    },
+    {
+      "exhibit": "H1",
+      "title": "September 3 correspondence - date and sender",
+      "foia": "CITY-2026-167",
+      "pdf_page": 2,
+      "source_sha256": "f140407dd8c1deac722250ae795147ce8f13fc22cf369c2f107243442474fe72",
+      "png": "Exhibit-H1.png",
+      "source_filename": "Gmail - City of Sherwood - Public Records Request CITY-2026-167_ Completed.pdf",
+      "public_image_sha256": "432d51d0f534f6759f217c7c5adea035c9f4667aabc43c7e3a14654036abd6be",
+      "redactions": [
+        "Gmail print-header metadata",
+        "JustFOIA private reply routing address"
+      ],
+      "excerpt": true
+    },
+    {
+      "exhibit": "H2",
+      "title": "September 3 request for approval records",
+      "foia": "CITY-2026-167",
+      "pdf_page": 3,
+      "source_sha256": "f140407dd8c1deac722250ae795147ce8f13fc22cf369c2f107243442474fe72",
+      "png": "Exhibit-H2.png",
+      "source_filename": "Gmail - City of Sherwood - Public Records Request CITY-2026-167_ Completed.pdf",
+      "public_image_sha256": "f1218834d3da57ce0fa289851daec2ef1678f8050878e644f74b99c4b47fb655",
+      "redactions": [
+        "Gmail print-header metadata"
+      ],
+      "excerpt": false
+    },
+    {
+      "exhibit": "I",
+      "title": "November 3 IT search correspondence",
+      "foia": "CITY-2026-224",
+      "pdf_page": 1,
+      "source_sha256": "0d5f27378c7ad209f0a65c4bd92269b1fa712d72e722836319647cf8792f1077",
+      "png": "Appendix-I.png",
+      "source_filename": "RE [EXT]New JustFOIA Records Request CITY-2026-211 (1).pdf",
+      "public_image_sha256": "633161c968b6ac72b4c53d2fd7765288f8702310f39f741db0d573e5c4f74d85",
+      "redactions": [],
+      "excerpt": false
+    },
+    {
+      "exhibit": "J",
+      "title": "November 30 release notices",
+      "foia": "CITY-2026-224",
+      "pdf_page": 1,
+      "source_sha256": "a557d00eebbad27e6521c3943d50bf3dd7135f92b4bee060bbc591112b37c498",
+      "png": "Appendix-J.png",
+      "source_filename": "Gmail - City 2026-224.pdf",
+      "public_image_sha256": "7c1b53414891419a755d30a4c8e1b60cd480b47848dda7aacb85fdce1d6c1b45",
+      "redactions": [
+        "Private reply routing or Gmail metadata",
+        "Private reply routing or Gmail metadata",
+        "Private reply routing or Gmail metadata"
+      ],
+      "excerpt": false
+    }
+  ],
+  "video": {
+    "source_sha256": "6371d7a8940921b9892e7175b783cd3e4ab30d32071aeae6ad1fce3973d0a759",
+    "web_sha256": "000f8648715299db1b247210719af463576e8a8905c01151d8447003c9f861c5",
+    "source_bytes": 58461704,
+    "web_bytes": 14048488,
+    "web_duration_seconds": 226.069313,
+    "dimensions": [
+      676,
+      480
+    ],
+    "method": "Uncut web derivative; H.264 re-encode, original AAC audio remuxed; faststart MP4",
+    "frames": 6782
+  },
+  "video_context": "Reported November 23, 2026 council meeting; supplied by ARAP. Meeting date and speaker not independently authenticated. Clip-relative machine captions are provisional.",
+  "method": "Original PDF page images, with yellow emphasis and permanent privacy masks. Source documents preserved; source and public image hashes distinguished."
+}

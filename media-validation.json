@@ -1,0 +1,13 @@
+{
+  "audio_packet_bytes_identical": true,
+  "audio_packets": 10597,
+  "audio_sha256": "3222c8c3f74bee3c004d1accc86e81c2947e4f860ee6274a070f22e70349716c",
+  "duration_seconds": 226.069313,
+  "video_decodes_at_sampled_times": [
+    0,
+    49,
+    144,
+    223
+  ],
+  "source_unchanged": true
+}
